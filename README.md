@@ -272,7 +272,7 @@ Through this project, I gained practical experience in:
 - Improve error handling and memory-allocation failure management.
 
 ## 👨‍💻 Author
-
+B Kamanth Roy
 **Project:** Arbitrary Precision Calculator (APC)  
 **Programming Language:** C  
 **Domain:** Data Structures & Algorithms
